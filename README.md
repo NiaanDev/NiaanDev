@@ -17,7 +17,7 @@ Started with classic web development: **PHP (Laravel)**, **JavaScript**, **Boots
 
 - 🚀 Turning [english-AI-audiobook](https://github.com/NiaanDev/english-AI-audiobook) into a tool people actually use to learn English
 - 🤖 Open-source AI projects with agent workflows — MCP servers, multi-model routing, free-tier-first architecture
-- 🎮 Shipping my first Godot game: auto-run, auto-combat, health-as-currency roguelike
+- 🎮 Currently trying my hand at game development — building my first Godot game, an auto-run, auto-combat, health-as-currency roguelike
 - 🌐 This profile as a portal: every project documented, demoed, and linked from one place
 - 🗣️ Professional English for engineers — so I can work with anyone, anywhere
 
