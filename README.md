@@ -4,12 +4,12 @@ Web engineer from Indonesia. I build things end to end — and lately, most of t
 
 ## Where I come from
 
-Started with classic web development: **PHP (Laravel)**, **JavaScript**, **Bootstrap**, and information systems for real institutions — a community health center system ([Sistem-Puskesmas](https://github.com/NiaanDev/Sistem-Puskesmas)) and tax-related tooling. Also **Python** and **Java** along the way.
+Started with classic web development: **PHP (Laravel)**, **JavaScript**, **Bootstrap**, and information systems for real institutions — a community health center system ([Sistem-Puskesmas](https://github.com/NiaanDev/Sistem-Puskesmas)) and a tax administration app for a local government communications office. Also **Python** and **Java** along the way.
 
 ## What I'm doing now
 
 - **AI integration** — building features on LLM APIs: Groq, OpenRouter, Gemini, Cloudflare Workers AI
-- **TypeScript** front-ends, like my [e-commerce landing page](https://github.com/NiaanDev/Ecommercelandingpage)
+- **TypeScript** front-ends, like my e-commerce landing pages
 - **Machine learning research** — Random Forest for retail stockout-risk classification (my thesis)
 - **Godot game dev** — prototyping a 2D side-scrolling idle roguelike, learning in public
 
@@ -17,7 +17,7 @@ Started with classic web development: **PHP (Laravel)**, **JavaScript**, **Boots
 
 - 🚀 Turning [english-AI-audiobook](https://github.com/NiaanDev/english-AI-audiobook) into a tool people actually use to learn English
 - 🤖 Open-source AI projects with agent workflows — MCP servers, multi-model routing, free-tier-first architecture
-- 🎮 Currently trying my hand at game development 
+- 🎮 Currently trying my hand at game development — building my first Godot game, an auto-run, auto-combat, health-as-currency roguelike
 - 🌐 This profile as a portal: every project documented, demoed, and linked from one place
 - 🗣️ Professional English for engineers — so I can work with anyone, anywhere
 
@@ -27,13 +27,16 @@ Started with classic web development: **PHP (Laravel)**, **JavaScript**, **Boots
 |---|---|---|
 | [english-AI-audiobook](https://github.com/NiaanDev/english-AI-audiobook) | AI-powered English audiobook tool | Python · LLM APIs |
 | [Sistem-Puskesmas](https://github.com/NiaanDev/Sistem-Puskesmas) | Information system for a community health center | Web · Database |
-| [Ecommercelandingpage](https://github.com/NiaanDev/Ecommercelandingpage) | E-commerce landing page | TypeScript |
+| E-commerce landing page | E-commerce landing page | TypeScript |
 
 ## My toolbox
 
 **Languages** — JavaScript · TypeScript · PHP · Python · Java
+
 **Web** — Laravel · Bootstrap · HTML/CSS
+
 **AI** — Groq · OpenRouter · Gemini · Cloudflare Workers AI · MCP
+
 **Tools** — Git · GitHub · VS Code · Godot
 
 ## How I work
